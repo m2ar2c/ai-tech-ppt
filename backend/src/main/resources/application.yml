@@ -1,0 +1,31 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3308/ry-vue?useUnicode=true&characterEncoding=utf-8&useSSL=false&serverTimezone=Asia/Shanghai
+    username: root
+    password: root
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jackson:
+    time-zone: Asia/Shanghai
+
+mybatis:
+  configuration:
+    map-underscore-to-camel-case: true
+
+# Configurable database column mappings for the tax_arrearage table
+# Update these values if your column names differ
+# Values are wrapped by the application with backticks to ensure compatibility with non-Latin identifiers
+# Defaults assume Chinese column names that match the data specification
+# Example alternative configuration:
+# tax-arrearage:
+#   columns:
+#     name: "taxpayer_name"
+#     status: "status"
+#     item: "collection_item"
+tax-arrearage:
+  columns:
+    name: "纳税人名称"
+    status: "纳税人状态"
+    item: "征收项目"

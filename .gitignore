@@ -9,3 +9,12 @@ Thumbs.db
 
 # Python virtual environments
 .venv/
+
+# Java build output
+/backend/target/
+*.iml
+.idea/
+
+# Node.js dependencies and build artifacts
+/frontend/node_modules/
+/frontend/dist/
